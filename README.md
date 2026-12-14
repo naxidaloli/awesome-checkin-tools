@@ -21,7 +21,7 @@
 | --- | --- | --- | :---: | --- |
 | **群报数自动签到与定位水印打卡助手** | 微信小程序「**群报数**」 | 固定围栏定位、高德地图选点、**8 套官方水印像素级拟合**、扫码/指定 Wi-Fi 签到、不限次历史补卡、本人核销/撤回 | 代理月卡 **¥5~15** · 单日 **¥0.5**（无售后） | [🌐 网页详页](https://naxidaloli.github.io/awesome-checkin-tools/tools/qunbaoshu/) · [📖 GitHub 14图详页](./tools/qunbaoshu/README.md) · [主站](https://qbs-reports.lvdpub.com) · [副站](https://qbs-reports.lavender8.top) |
 | **班级魔方 / 学工魔方自动签到与销假助手** | **班级魔方 / 学工魔方 / 校园魔方**（多人 H5 + 单人小程序双版本） | 7×24 定时自动 GPS、图库拍照、7 位码扫码签到、销假代办；**多人版支持异地分享代扫与跨账号批签**，**单人版限本人微信扫一扫自用** | 散客：多人 **¥3/天·¥25/月**，单人 **¥0.5/天·¥15/月**；多人代理：单日 **¥0.5(4起)**，月 **¥15(2起)/¥10(4起)/¥5(10起)** | [🌐 网页详页（含对比与限制）](https://naxidaloli.github.io/awesome-checkin-tools/tools/banjimofang/) · [📖 GitHub 11图详页](./tools/banjimofang/README.md) · [多人主站](https://class-cube.lvdpub.com/login/) · [单人主站](https://class-miniapp.lavender8.top/) |
-| **微助教自动签到机器人（微信智能体）** | 微信服务号「**微助教**」 | 授权码独立管理台 + 微信 `/wzj` 指令，支持普通/GPS 签到 **15~30 秒自定义随机延迟**自动完成、二维码签到实时监听推送、企业微信 24h 断联保底通知 | 授权码开通 / 代理对接（联系 QQ / TG） | [🌐 网页详页](https://naxidaloli.github.io/awesome-checkin-tools/tools/weizhujiao/) · [📖 GitHub 8图详页](./tools/weizhujiao/README.md) |
+| **微助教自动签到机器人（微信智能体）** | 微信服务号「**微助教**」 | 授权码独立管理台 + 微信 `/wzj` 指令，支持普通/GPS 签到 **15~30 秒自定义随机延迟**自动完成、二维码签到实时监听推送、企业微信 24h 断联保底通知 | **`¥6 / 月`**（授权码开通） | [🌐 网页详页](https://naxidaloli.github.io/awesome-checkin-tools/tools/weizhujiao/) · [📖 GitHub 8图详页](./tools/weizhujiao/README.md) |
 | **群报数预约选课与热门名额监听** | 微信小程序「**群报数**」 | 服务端开放状态智能轮询、多志愿精准排序提交、防重复提交状态机、支持独立稳定部署 | 按需接入咨询 | [🌐 网页详页](https://naxidaloli.github.io/awesome-checkin-tools/tools/qunbaoshu-enroll/) · [📖 GitHub 详页](./tools/qunbaoshu-enroll/README.md) |
 | **常见微信接龙与在线问卷快填套件** | 高频接龙 / 在线问卷 | 常用个人资料模板预填、历史表单快捷复用、提交前可视化预览 | 开发规划中 | [💡 催更 / 提交场景需求](https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml) |
 
@@ -48,6 +48,7 @@
   * 散客价（[链动小铺](https://pay.ldxp.cn/shop/5C5KJTWT/moun78)）：多人 **`¥3/天` · `¥25/月`** ｜ 单人 **`¥0.5/天` · `¥15/月`**（⚠️ **所有单天版本无售后**）
   * 多人版代理价：单日 **`¥0.5/天`（4个起拿，无售后）** ｜ 月卡 **`¥15`（2个起）** / **`¥10`（4个起）** / **`¥5`（10个起）**
 * **③ 微助教自动签到机器人**（[网页详页](https://naxidaloli.github.io/awesome-checkin-tools/tools/weizhujiao/) ｜ [GitHub 详页](./tools/weizhujiao/README.md)）：
+  * 价格：**`¥6 / 月`**（一码一微信登录位，全功能包含）；
   * 能力：微信智能体管理台 + `/wzj` 插件，支持普通/GPS 签到随机延迟自动完成、实时二维码监听提醒与企业微信 24h 断联保底推送；授权开通与代理合作联系下方 QQ 或 Telegram。
 
 ---
