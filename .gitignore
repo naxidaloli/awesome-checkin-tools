@@ -1,0 +1,10 @@
+# Local-only operational guides and agent instructions (never push to public repo)
+_local/
+AGENTS.md
+CLAUDE.md
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

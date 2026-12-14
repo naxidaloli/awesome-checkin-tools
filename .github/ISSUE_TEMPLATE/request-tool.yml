@@ -1,0 +1,31 @@
+name: 💡 许愿 / 反馈希望支持的新平台
+description: 告诉我们你最常遇到的繁琐填报或打卡小程序，呼声高的场景将优先评估开发
+title: "[需求反馈] 希望支持：<小程序或平台名称>"
+labels: ["tool-request"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: 目标平台 / 微信小程序名称
+      placeholder: 例如：某打卡小程序 / 某在线问卷平台
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_points
+    attributes:
+      label: 最折磨你的高频痛点场景
+      placeholder: 例如：固定围栏定位、水印拍照、重复填固定信息、周期补卡、限额预约等
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 使用频率
+      options:
+        - 每天都需要填报 / 打卡
+        - 每周 2~5 次
+        - 每月或偶发使用
+    validations:
+      required: true

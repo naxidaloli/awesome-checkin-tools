@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>群报数预约选课与热门名额自动监听 · 工具详情</title>
+  <meta name="description" content="微信小程序「群报数」预约选课与热门活动名额自动监听工具：服务端开放状态轮询、多志愿精准排序提交、防重复提交状态机与稳定部署。" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/logo.svg" alt="Awesome Checkin Tools" />
+        <span>checkin·hub</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="../../">← 返回全部工具</a>
+        <a href="../qunbaoshu/">群报数自动签到</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn button-inverted" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 咨询接入</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="band band--dark band--compact">
+    <div class="container">
+      <a class="breadcrumb" href="../../">← 返回全部填报工具集合</a>
+      <div class="hero-center">
+        <div class="eyebrow">
+          <span class="eyebrow-pill">官方自研</span>
+          <span>微信小程序 · 群报数预约选课</span>
+        </div>
+        <h1 class="hero-title hero-title--sub">群报数<span class="chip-lime-keyword">预约选课</span>自动监听助手</h1>
+        <p class="hero-lede">
+          面向群报数限时预约、课程选报与热门限额活动。按服务端开放状态自动分级轮询，活动开放瞬间依配置的多志愿优先级顺序提交，内置防重复提交状态机与超时结果自检。
+        </p>
+        <div class="cta-row">
+          <a class="btn button-inverted" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 咨询接入：2859906711</a>
+          <a class="btn button-ghost-on-dark" href="../qunbaoshu/">查看群报数日常签到工具</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--night band--compact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">CORE CAPABILITIES</div>
+          <h2 class="section-title">核心能力与防误提设计</h2>
+        </div>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>服务端状态分级轮询</h3>
+          <p>远离开放时间低频节省资源，临近开放自动切换高频检测，严格以服务端真实开放状态为准。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>多志愿精准排序</h3>
+          <p>按优先级全名精确匹配日期、时段与课程名，首选名额耗尽时按序尝试后备志愿，绝不并发乱发。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>防重复提交状态机</h3>
+          <p>提交前基线核对、网络超时自动回查是否已提交成功、成功后落盘锁定防重复占坑。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>稳定容器化运行</h3>
+          <p>支持独立 Linux 云服务器轻量化部署（1C1G 即可），避免电脑休眠或断网错过开放窗口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--light band--compact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">BOUNDARY &amp; ACCESS</div>
+          <h2 class="section-title">适用说明与接入方式</h2>
+          <p class="section-desc">
+            仅限本人账号与合规授权的单账号预约场景，不支持多账号并发刷量。如需评估预约表单适配或接入方案，请携带活动时间说明联系 QQ <code>2859906711</code>。
+          </p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn button-primary" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">联系 QQ 咨询</a>
+        <a class="btn button-outline-on-light" href="../../">← 返回全部工具集合</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-squiggle" aria-hidden="true">
+    <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+      <path d="M0 9 Q 36 1, 72 9 T 144 9 T 216 9 T 288 9 T 360 9 T 432 9 T 504 9 T 576 9 T 648 9 T 720 9 T 792 9 T 864 9 T 936 9 T 1008 9 T 1080 9 T 1152 9 T 1224 9 T 1296 9 T 1368 9 T 1440 9" fill="none" stroke="#c2ef4e" stroke-width="2.5" />
+    </svg>
+  </div>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Awesome Checkin Tools · 群报数预约选课详页</span>
+      <div class="footer-links">
+        <a href="../../">工具集合首页</a>
+        <a href="../qunbaoshu/">群报数自动签到</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

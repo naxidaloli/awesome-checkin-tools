@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>微助教自动签到机器人（微信智能体管理台）· 工具详情与开通方式</title>
+  <meta name="description" content="微助教自动签到机器人：基于微信智能体管理台与 /wzj 插件，支持微助教普通签到与 GPS 签到自定义随机延迟自动完成、二维码签到实时监听提醒、微信消息结果推送与企业微信 24h 断联保底通知。" />
+  <meta name="keywords" content="微助教,微助教自动签到,微助教签到机器人,微助教GPS签到,微助教二维码签到,微助教助手,weizhujiao,wzj" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/logo.svg" alt="Awesome Checkin Tools" />
+        <span>checkin·hub</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="../../">← 返回全部工具</a>
+        <a href="#features">核心能力</a>
+        <a href="#proof">功能界面实拍</a>
+        <a href="#steps">四步上手</a>
+        <a href="#access">开通与合作</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn button-ghost-on-dark" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG @ZiChuanFeng</a>
+        <a class="btn button-inverted" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 咨询开通</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a class="nav-item" href="../../">← 返回全部工具集合</a>
+      <a class="nav-item" href="#features">核心能力</a>
+      <a class="nav-item" href="#proof">功能界面实拍</a>
+      <a class="nav-item" href="#steps">四步上手流程</a>
+      <a class="nav-item" href="#access">授权开通与代理对接</a>
+      <div class="cta-row" style="margin-top:8px">
+        <a class="btn button-inverted" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 咨询开通</a>
+        <a class="btn button-ghost-on-dark" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG @ZiChuanFeng</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Band 1: Dark Hero -->
+  <section class="band band--dark band--compact">
+    <div class="container">
+      <a class="breadcrumb" href="../../">← 返回全部填报工具集合</a>
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-pill">官方自研 · 机器人插件</span>
+            <span>微助教 · 微信智能体管理台</span>
+          </div>
+          <h1 class="hero-title hero-title--sub">微助教<span class="chip-lime-keyword">自动签到</span>机器人与实时提醒</h1>
+          <p class="hero-lede">
+            基于「微信智能体管理台」与 <code>/wzj</code> 微助教插件构建。一人一授权码独立隔离，扫码绑定个人微信机器人后，支持<strong>普通签到与 GPS 签到随机延迟自动完成</strong>、<strong>二维码签到实时监听推送</strong>，并可选接入<strong>企业微信 24h 断联保底通知</strong>。
+          </p>
+          <div class="cta-row">
+            <a class="btn button-inverted" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 咨询开通：2859906711</a>
+            <a class="btn button-ghost-on-dark" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">Telegram：@ZiChuanFeng</a>
+            <a class="btn button-ghost-on-dark" href="#proof">查看界面实拍</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">3 类签到</div>
+              <div class="metric-label">普通 / GPS / 二维码监听</div>
+            </div>
+            <div>
+              <div class="metric-val">15~30 秒</div>
+              <div class="metric-label">自定义防秒签随机延迟</div>
+            </div>
+            <div>
+              <div class="metric-val">双端提醒</div>
+              <div class="metric-label">微信对话 + 企业微信保底</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-bar">
+            <span>微信智能体管理台 · 微助教 /wzj 插件</span>
+            <span>点击图片放大预览</span>
+          </div>
+          <img src="./assets/05-live-qr-monitor.png" alt="微助教实时签到二维码监听面板预览" data-zoom="微助教插件「实时签到二维码」监听中状态面板" />
+          <div class="hero-visual-caption">
+            <span>网页控制台 + 微信聊天指令双端联动</span>
+            <span>一码一微信登录位 · 数据隔离</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Night — Core Capabilities Table -->
+  <section class="band band--night band--compact" id="features">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">CORE CAPABILITIES</div>
+          <h2 class="section-title">核心功能与签到场景支持</h2>
+          <p class="section-desc">
+            无需长期挂电脑脚本，网页控制台一键启用插件即可运行；同时支持在微信里直接发 <code>/wzj</code> 指令查状态、改坐标或取实时二维码链接。
+          </p>
+        </div>
+      </div>
+
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>功能模块</th>
+              <th>具体表现与亮点说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>普通签到 / GPS 签到</td>
+              <td>勾选<strong>「自动签到与提醒」</strong>后自动侦测并完成签到，支持自定义随机延迟（默认 <strong>15~30 秒</strong>，可自由调整最小/最大秒数或设为 0 立即签），完成后即时微信推送第几名与课程详情。</td>
+            </tr>
+            <tr>
+              <td>二维码签到实时监听</td>
+              <td>管理台「实时签到二维码」面板持续处于<strong>监听中</strong>状态；课堂一发起二维码签到立即微信通知，回复 <code>/wzj qr</code> 或打开管理台即可获取实时签到链接与二维码，有效期内快速完成签到。</td>
+            </tr>
+            <tr>
+              <td>微信指令双向交互</td>
+              <td>直接在微信聊天发送 <code>/wzj 绑定链接</code>、<code>/wzj gps 纬度 经度</code>、<code>/wzj qr</code> 等指令，随时更新绑定与定位，无需频繁切回电脑浏览器。</td>
+            </tr>
+            <tr>
+              <td>企业微信 24h 保底推送</td>
+              <td>可选启用内置<strong>「企业微信应用」</strong>插件，通过企业微信 UserID 或手机号反查验证身份，解决微信 ClawBot 超过 24 小时未对话断联的问题，支持到期保活提醒与卡片推送。</td>
+            </tr>
+            <tr>
+              <td>一人一码独立空间</td>
+              <td>授权码首次输入自动开通，退出或换设备输入同一授权码即可重登；一个授权码绑定一个微信登录位，插件配置与身份信息独立隔离、重扫机器人登录不丢失配置。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Dark — Real Screenshots Showcase -->
+  <section class="band band--dark" id="proof">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">REAL SCREENSHOTS &amp; PROOF</div>
+          <h2 class="section-title">管理台界面与微信实拍效果</h2>
+          <p class="section-desc">
+            以下均为已脱敏真实运行界面（授权码、账号链接、个人 ID 与坐标均已做遮挡保护），点击任意图片可全屏放大。
+          </p>
+        </div>
+        <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/blob/main/tools/weizhujiao/README.md" target="_blank" rel="noopener">GitHub 8图详页</a>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/01-auth-login.png" alt="微信智能体管理台授权码登录" data-zoom="STEP 01：输入授权码进入控制台，首次输入自动开通，换设备同码重登" />
+          </div>
+          <div class="shot-body">
+            <h3>授权码登录管理台（一码一位）</h3>
+            <p>输入发放的授权码即可自动开通专属控制台，退出或更换设备重新输入原授权码即可继续管理，数据完全隔离。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/02-bot-bind.png" alt="扫码绑定微信机器人" data-zoom="STEP 02：填写机器人名称并生成登录二维码，微信扫一扫绑定并确认运行中状态" />
+          </div>
+          <div class="shot-body">
+            <h3>扫码绑定微信机器人</h3>
+            <p>自定义机器人名称后生成二维码，手机微信扫一扫按提示确认即可上线；可在「微信用户接入」核对并放行本人账号。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/03-plugin-market.png" alt="插件市场一键启用微助教插件" data-zoom="STEP 03：进入插件市场找到「微助教」卡片一键启用，同时内置企业微信应用与 Webhook 通知插件" />
+          </div>
+          <div class="shot-body">
+            <h3>插件市场一键启用「微助教」</h3>
+            <p>支持模块化插件架构：一键启用微助教签到助手，重扫机器人登录不会丢失已配置的插件参数与绑定关系。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/04-plugin-config.png" alt="微助教插件配置绑定链接、经纬度与随机延迟" data-zoom="STEP 04：粘贴微助教绑定链接，设置默认纬度/经度与自动签到随机延迟（默认 15~30 秒）" />
+          </div>
+          <div class="shot-body">
+            <h3>绑定账号 + 经纬度 + 自定义随机延迟</h3>
+            <p>填入电脑微信获取的微助教绑定链接与位置坐标，勾选「自动签到与提醒」并按需设置 15~30 秒随机延迟区间。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/05-live-qr-monitor.png" alt="实时签到二维码监听面板" data-zoom="实时签到二维码面板：显示「监听中」后自动捕获课堂二维码与实时签到链接" />
+          </div>
+          <div class="shot-body">
+            <h3>实时签到二维码监听面板</h3>
+            <p>展开「实时二维码」看到「监听中」即进入实时守护状态，课堂发起二维码签到后自动捕获实时链接与二维码。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/06-wechat-result.png" alt="微信机器人自动签到推送与微助教签到成功界面" data-zoom="真实效果实拍：微信聊天回复 /wzj qr 获取实时链接、自动 GPS/普通签到成功推送及微助教「签到成功」页面" />
+          </div>
+          <div class="shot-body">
+            <h3>微信推送通知 + 微助教「签到成功」实拍</h3>
+            <p>自动完成普通/GPS 签到后微信实时回报签到类型与名次；二维码签到回复 <code>/wzj qr</code> 秒取实时链接，跳转显示「签到成功」。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/07-wecom-fallback.png" alt="企业微信应用24小时断联保底推送" data-zoom="企业微信应用插件：验证绑定企业微信 UserID 或手机号反查，开启 24h 断联保底推送与保活提醒" />
+          </div>
+          <div class="shot-body">
+            <h3>企业微信应用：24h 断联保底推送</h3>
+            <p>可选绑定企业微信身份并开启同步，即使超过 24 小时未主动向机器人发消息，依然可通过企业微信卡片收到实时通知。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/08-wzj-service-entry.png" alt="电脑微信微助教服务号获取绑定链接" data-zoom="电脑微信打开「微助教服务号 → 学生 → 全部 → 用默认浏览器打开」即可复制账号绑定链接" />
+          </div>
+          <div class="shot-body">
+            <h3>电脑微信 3 步获取绑定链接</h3>
+            <p>无需复杂抓包软件：在电脑微信微助教服务号点进学生首页，点击右上角「用默认浏览器打开」即可直接复制绑定链接。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Night — 4 Steps Quickstart -->
+  <section class="band band--night band--compact" id="steps">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">QUICK START</div>
+          <h2 class="section-title">四步完成配置并启动监听</h2>
+          <p class="section-desc">整个绑定流程无需抓包工具，跟着以下四步 3 分钟即可启用自动签到与二维码监听。</p>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>授权码登录控制台</h3>
+          <p>打开开通时下发的微信智能体管理台地址，选择「授权码登录」并进入专属控制台。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>扫码绑定机器人</h3>
+          <p>在「机器人」页填写名称并生成二维码，微信扫一扫确认，核对机器人为「运行中」。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>启用微助教插件</h3>
+          <p>进入「插件市场」启用「微助教」插件；如需 24h 断联保底可一并配置「企业微信应用」。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>贴入绑定链接保存</h3>
+          <p>电脑微信打开微助教服务号用浏览器打开复制链接，贴入插件配置并设好坐标与延迟即生效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Light Canvas — Access & Agency Contact (QQ + Telegram Only) -->
+  <section class="band band--light band--compact" id="access">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">ACCESS &amp; CHANNEL</div>
+          <h2 class="section-title">授权开通、代理合作与后台对接</h2>
+          <p class="section-desc">
+            微助教自动签到机器人采用「授权码独立空间」模式发放，开通个人授权码、获取完整使用教程或洽谈批量代理拿货，请直接通过下方 QQ 或 Telegram 联系对接。
+          </p>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <div class="eyebrow">QQ CONTACT</div>
+          <h3>QQ 直连对接</h3>
+          <p>个人开通授权码、使用答疑、批量代理拿货与后台通道对接，备注「微助教机器人」即可快速响应。</p>
+          <a class="btn button-primary" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ：2859906711</a>
+        </article>
+
+        <article class="pillar-card">
+          <div class="eyebrow">TELEGRAM</div>
+          <h3>Telegram 联系</h3>
+          <p>习惯使用 Telegram 沟通的个人用户或渠道代理，可直接私聊联系开通与批量合作。</p>
+          <a class="btn button-outline-on-light" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG：@ZiChuanFeng</a>
+        </article>
+
+        <article class="pillar-card">
+          <div class="eyebrow">MORE TOOLS</div>
+          <h3>查看更多填报工具</h3>
+          <p>返回统一聚合大厅，同时浏览群报数自动签到（8套水印拟合）、班级/学工魔方双版本等更多工具。</p>
+          <a class="btn button-outline-on-light" href="../../">← 返回工具集合首页</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 6: Closing -->
+  <section class="band band--night band--compact">
+    <div class="container">
+      <div class="closing-box">
+        <div class="notice-box" style="margin-top:0">
+          <strong>重要提醒：</strong><br />
+          1. 本工具为非开源效率工具展示与操作说明页，不公开管理台与插件源码，谢绝索要源码。<br />
+          2. 绑定链接包含个人账号信息，请仅粘贴在本人专属授权码的插件配置中，切勿转发他人；若提示链接过期，从电脑微信微助教服务号重新打开复制即可刷新。<br />
+          3. 仅限用于本人账号的日常课程签到提醒与合规效率辅助，请遵守所在课程的签到管理规定。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-squiggle" aria-hidden="true">
+    <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+      <path d="M0 9 Q 36 1, 72 9 T 144 9 T 216 9 T 288 9 T 360 9 T 432 9 T 504 9 T 576 9 T 648 9 T 720 9 T 792 9 T 864 9 T 936 9 T 1008 9 T 1080 9 T 1152 9 T 1224 9 T 1296 9 T 1368 9 T 1440 9" fill="none" stroke="#c2ef4e" stroke-width="2.5" />
+    </svg>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Awesome Checkin Tools · 微助教自动签到机器人详页</span>
+      <div class="footer-links">
+        <a href="../../">工具集合首页</a>
+        <a href="../qunbaoshu/">群报数自动签到</a>
+        <a href="../banjimofang/">班级/学工魔方</a>
+        <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG @ZiChuanFeng</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxCaption"></span>
+        <button class="btn button-ghost-on-dark" id="lightboxClose" type="button">关闭 (ESC)</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+    menuToggle.addEventListener("click", () => {
+      const open = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobileDrawer.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    document.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.getAttribute("src");
+        lightboxImg.alt = img.getAttribute("alt") || "";
+        lightboxCaption.textContent = img.getAttribute("data-zoom") || "";
+        lightbox.classList.add("open");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox(); });
+  </script>
+</body>
+</html>

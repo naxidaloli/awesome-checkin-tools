@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>便捷填报与自动签到工具集合 · Awesome Checkin Tools</title>
+  <meta name="description" content="便捷填报与自动签到工具统一聚合导航站：收录微信小程序「群报数」定位/水印打卡、「班级魔方 / 学工魔方 / 校园魔方」多人与单人自动签到销假、「微助教」自动签到机器人、预约选课监听以及社区用户分享的更多高效填报工具。" />
+  <meta name="keywords" content="填报工具集合,自动签到工具,群报数,群报数打卡,班级魔方,学工魔方,校园魔方,微助教,微助教自动签到,定位打卡,水印拍照,微信小程序自动填报,qunbaoshu,banjimofang,weizhujiao,bjmf,wzj" />
+  <meta property="og:title" content="便捷填报与自动签到工具集合 · Awesome Checkin Tools" />
+  <meta property="og:description" content="一站聚合官方自研与社区分享的各类高效填报、定位打卡、水印拍照与预约工具，点进各自详页查看实拍与使用说明。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./">
+        <img src="./assets/logo.svg" alt="Awesome Checkin Tools" />
+        <span>checkin·hub</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#tools">全部工具</a>
+        <a href="#how">收录与合作</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml" target="_blank" rel="noopener">投稿分享</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml" target="_blank" rel="noopener">许愿新平台</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml" target="_blank" rel="noopener">投稿工具</a>
+        <a class="btn button-inverted" href="#tools">浏览目录</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a class="nav-item" href="#tools">全部工具</a>
+      <a class="nav-item" href="#how">收录与合作</a>
+      <a class="nav-item" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml" target="_blank" rel="noopener">投稿分享工具</a>
+      <a class="nav-item" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml" target="_blank" rel="noopener">许愿新平台</a>
+      <a class="nav-item" href="https://github.com/naxidaloli/awesome-checkin-tools" target="_blank" rel="noopener">GitHub 仓库</a>
+    </div>
+  </header>
+
+  <!-- Band 1: Compact Hub Hero (Pure Aggregation Focus) -->
+  <section class="band band--dark band--compact">
+    <div class="container">
+      <div class="hero-center">
+        <div class="eyebrow">
+          <span class="eyebrow-pill">AWESOME DIRECTORY</span>
+          <span>UNIFIED FORM &amp; CHECK-IN TOOLS HUB</span>
+        </div>
+        <h1 class="hero-title">一站汇总高频<span class="chip-lime-keyword">填报工具</span>集合</h1>
+        <p class="hero-lede">
+          按场景聚合官方自研与社区用户分享的微信小程序打卡、定位水印、预约选课、接龙问卷等高效填报工具。每个工具均配独立详情页与实拍效果，点开即用，持续扩充。
+        </p>
+        <div class="cta-row">
+          <a class="btn button-inverted" href="#tools">进入工具大厅</a>
+          <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml" target="_blank" rel="noopener">投稿分享你的工具</a>
+          <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml" target="_blank" rel="noopener">反馈想支持的新平台</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val" id="metricLiveCount">4</div>
+            <div class="metric-label">已上线可用工具</div>
+          </div>
+          <div>
+            <div class="metric-val" id="metricTotalCount">6</div>
+            <div class="metric-label">目录收录条目</div>
+          </div>
+          <div>
+            <div class="metric-val">开放共建</div>
+            <div class="metric-label">官方自研 + 社区投稿</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Night Canvas — Main Multi-Tool Aggregator Directory -->
+  <section class="band band--night" id="tools">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">TOOL DIRECTORY</div>
+          <h2 class="section-title">全部填报与签到工具</h2>
+          <p class="section-desc">
+            支持按关键词、来源与场景快速筛选。点击任意工具的「查看详情」进入该工具独立介绍页（含完整截图、教程与价格说明）。
+          </p>
+        </div>
+      </div>
+
+      <div class="directory-controls">
+        <div class="controls-row">
+          <div class="search-box">
+            <input class="search-input" id="searchInput" type="search" placeholder="搜索工具、小程序或场景（群报数 / 班级魔方 / 微助教 / 水印 / 销假）" aria-label="搜索工具" />
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="按来源筛选">
+            <button class="filter-pill active" data-source="all" type="button">全部来源</button>
+            <button class="filter-pill" data-source="official" type="button">官方自研</button>
+            <button class="filter-pill" data-source="community" type="button">社区分享</button>
+            <button class="filter-pill" data-source="soon" type="button">即将上线</button>
+          </div>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="按场景分类筛选">
+          <button class="category-pill active" data-category="all" type="button">全部分类</button>
+          <button class="category-pill" data-category="checkin" type="button">定位 / 水印打卡</button>
+          <button class="category-pill" data-category="reservation" type="button">预约选课</button>
+          <button class="category-pill" data-category="form" type="button">表单 / 接龙</button>
+          <button class="category-pill" data-category="community" type="button">社区共建</button>
+        </div>
+      </div>
+
+      <div class="tools-grid" id="toolsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Band 3: Light Canvas — How This Hub Works / Contribute / Agency -->
+  <section class="band band--light" id="how">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">HOW IT WORKS &amp; COMMUNITY</div>
+          <h2 class="section-title">开放收录 · 持续扩展更多填报工具</h2>
+          <p class="section-desc">
+            首页只做清爽聚合导航，不让单一工具刷屏；每个工具的完整截图、使用教程与收费政策全部收纳在各自的独立详情页中。
+          </p>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <div class="eyebrow">01 · OFFICIAL TOOLS</div>
+          <h3>官方自研 · 独立详页与稳定线路</h3>
+          <p>标有「官方自研」的工具由本站团队长期维护（群报数、班级/学工魔方、微助教机器人），均提供实拍界面、图文教程与透明拿货价。</p>
+          <a class="btn button-primary" href="#tools">浏览官方工具</a>
+        </article>
+
+        <article class="pillar-card">
+          <div class="eyebrow">02 · COMMUNITY SHARE</div>
+          <h3>社区投稿 · 30 秒免费收录展示</h3>
+          <p>欢迎开发者与热心用户提交自己制作或亲测好用的开源/网页填报工具。通过 Issue 表单或 PR 审核后即刻上架首页并保留署名与项目直链。</p>
+          <a class="btn button-outline-on-light" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml" target="_blank" rel="noopener">一键提交投稿</a>
+        </article>
+
+        <article class="pillar-card">
+          <div class="eyebrow">03 · CHANNEL &amp; CUSTOM</div>
+          <h3>代理拿货与后台渠道对接</h3>
+          <p>自研工具支持按需提码与代理批量拿货；长期收集高频打卡/表单痛点，欢迎通过 QQ 或 Telegram 直接联系对接。</p>
+          <div class="cta-row" style="margin-top:auto">
+            <a class="btn button-outline-on-light" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ：2859906711</a>
+            <a class="btn button-outline-on-light" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG：@ZiChuanFeng</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Dark Closing Notice & Footer -->
+  <section class="band band--night band--compact">
+    <div class="container">
+      <div class="closing-box">
+        <div class="eyebrow" style="justify-content:center">STAY UPDATED</div>
+        <h2 class="section-title">收藏本集合页，第一时间获取新工具上线</h2>
+        <p class="section-desc">
+          后续新增任何自研或社区分享的填报工具，只需维护 <code>data/tools.json</code> 与对应独立详页，本页面自动同步更新。
+        </p>
+        <div class="cta-row">
+          <a class="btn button-inverted" href="https://github.com/naxidaloli/awesome-checkin-tools" target="_blank" rel="noopener">Star GitHub 仓库</a>
+          <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">阅读投稿收录规范</a>
+        </div>
+
+        <div class="notice-box">
+          <strong>重要提醒与责任边界：</strong><br />
+          1. 标注为「官方自研」的工具为非开源效率工具展示与文档入口，不公开服务端及核心源码，谢绝索要源码。<br />
+          2. 标注为「社区分享」的工具仅作目录导航收录，不对第三方站点、代码安全性或收费行为背书，使用前请自行核实。<br />
+          3. 本目录收录的所有工具仅用于本人账号的日常效率辅助与个人便捷填报，严禁用于恶意刷量或冒用他人账号。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-squiggle" aria-hidden="true">
+    <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+      <path d="M0 9 Q 36 1, 72 9 T 144 9 T 216 9 T 288 9 T 360 9 T 432 9 T 504 9 T 576 9 T 648 9 T 720 9 T 792 9 T 864 9 T 936 9 T 1008 9 T 1080 9 T 1152 9 T 1224 9 T 1296 9 T 1368 9 T 1440 9" fill="none" stroke="#c2ef4e" stroke-width="2.5" />
+    </svg>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Awesome Checkin Tools · naxidaloli</span>
+      <div class="footer-links">
+        <a href="./tools/qunbaoshu/">群报数自动签到</a>
+        <a href="./tools/banjimofang/">班级/学工魔方签到</a>
+        <a href="./tools/weizhujiao/">微助教机器人</a>
+        <a href="./tools/qunbaoshu-enroll/">群报数预约选课</a>
+        <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG @ZiChuanFeng</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">投稿规范</a>
+        <a href="https://github.com/naxidaloli/awesome-checkin-tools" target="_blank" rel="noopener">GitHub 仓库</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 离线/file:// 兜底数据；部署 GitHub Pages 后自动优先从 ./data/tools.json 读取最新列表
+    const FALLBACK_TOOLS = [
+      {
+        id: "qunbaoshu-checkin",
+        source: "official",
+        sourceLabel: "官方自研 · 主推",
+        platform: "微信小程序 · 群报数",
+        category: "checkin",
+        categoryLabel: "定位 / 水印打卡",
+        name: "群报数自动签到与定位水印打卡助手",
+        status: "live",
+        statusLabel: "已上线",
+        featured: true,
+        accessType: "网页免安装 · 授权码",
+        priceSummary: "代理月卡 ¥5~15 · 单日 ¥0.5",
+        cover: "./tools/qunbaoshu/assets/02-landing-hero.png",
+        coverAlt: "群报数自动签到工具主站预览",
+        desc: "完整覆盖群报数「指定地点定位」「当前位置定位」「8 套官方水印拍照拟合」「扫码参与」「连接指定 Wi-Fi 签到」「不限次历史补卡」与「本人核销/撤回」。",
+        tags: ["群报数", "定位打卡", "8套水印拟合", "Wi-Fi/扫码", "历史补卡", "本人核销"],
+        keywords: "群报数 群报数打卡 群报数签到 群报数定位 群报数水印 群报数补卡 群报数核销 群报数WiFi 群报数扫码 qunbaoshu qbs qun100",
+        links: [
+          { label: "查看详情与实拍", url: "./tools/qunbaoshu/", style: "inverted", sameTab: true },
+          { label: "进入主站", url: "https://qbs-reports.lvdpub.com", style: "ghost" },
+          { label: "国内副站", url: "https://qbs-reports.lavender8.top", style: "ghost" }
+        ]
+      },
+      {
+        id: "banjimofang-checkin",
+        source: "official",
+        sourceLabel: "官方自研 · 双版本",
+        platform: "班级魔方 / 学工魔方 / 校园魔方",
+        category: "checkin",
+        categoryLabel: "定位 / 定时签到 · 销假",
+        name: "班级魔方 / 学工魔方自动签到与销假助手",
+        status: "live",
+        statusLabel: "已上线",
+        featured: true,
+        accessType: "多人 H5 托管 + 单人小程序版",
+        priceSummary: "多人 ¥3/天·¥25/月 ｜ 单人 ¥0.5/天·¥15/月 ｜ 代理 ¥5/月起",
+        cover: "./tools/banjimofang/assets/multi-01-landing.jpg",
+        coverAlt: "班级魔方学工魔方自动签到助手首页预览",
+        desc: "提供多人版（不限人数、支持异地分享链接代扫、全系三魔方）与单人版（限单人微信扫一扫自用、仅班级/学工魔方）；支持 7×24 定时 GPS、图库拍照、7 位码扫码签到与销假。",
+        tags: ["班级魔方", "学工魔方", "校园魔方", "多人/单人双版", "定时自动签到", "销假代办"],
+        keywords: "班级魔方 学工魔方 校园魔方 魔方云助手 自动签到 定时签到 扫码签到 销假 banjimofang xuegongmofang bjmf xgmf 多人 单人",
+        links: [
+          { label: "查看双版详情与限制", url: "./tools/banjimofang/", style: "inverted", sameTab: true },
+          { label: "多人版主站", url: "https://class-cube.lvdpub.com/login/", style: "ghost" },
+          { label: "单人版主站", url: "https://class-miniapp.lavender8.top/", style: "ghost" }
+        ]
+      },
+      {
+        id: "weizhujiao-bot",
+        source: "official",
+        sourceLabel: "官方自研 · 机器人",
+        platform: "微信服务号 · 微助教",
+        category: "checkin",
+        categoryLabel: "机器人自动签到 · 实时提醒",
+        name: "微助教自动签到机器人（微信智能体）",
+        status: "live",
+        statusLabel: "已上线",
+        featured: true,
+        accessType: "网页管理台 + 微信 /wzj 指令",
+        priceSummary: "授权码开通 · QQ / TG 对接",
+        cover: "./tools/weizhujiao/assets/05-live-qr-monitor.png",
+        coverAlt: "微助教自动签到机器人实时二维码监听面板预览",
+        desc: "一码一微信登录位独立管理台，启用「微助教」插件后支持普通/GPS 签到 15~30 秒自定义随机延迟自动完成、二维码签到实时监听推送，并可选企业微信 24h 断联保底提醒。",
+        tags: ["微助教", "微信机器人", "GPS随机延迟", "实时二维码监听", "企业微信保底", "无需抓包"],
+        keywords: "微助教 微助教签到 微助教自动签到 微助教机器人 微助教二维码 微助教GPS weizhujiao wzj 微信智能体",
+        links: [
+          { label: "查看详情与实拍", url: "./tools/weizhujiao/", style: "inverted", sameTab: true },
+          { label: "QQ 咨询开通", url: "http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes", style: "ghost" },
+          { label: "TG @ZiChuanFeng", url: "https://t.me/ZiChuanFeng", style: "ghost" }
+        ]
+      },
+      {
+        id: "qunbaoshu-enroll",
+        source: "official",
+        sourceLabel: "官方自研",
+        platform: "微信小程序 · 群报数",
+        category: "reservation",
+        categoryLabel: "预约选课",
+        name: "群报数预约选课与热门名额自动监听",
+        status: "live",
+        statusLabel: "已上线",
+        featured: false,
+        accessType: "按需部署 / 独立运行",
+        priceSummary: "按需接入咨询",
+        cover: "",
+        coverKicker: "RESERVATION WATCHER · QUNBAOSHU",
+        coverHeadline: "多志愿排序 · 开放瞬间自动抢报",
+        coverSub: "服务端状态轮询 · 防重复提交状态机 · 支持 Linux Docker",
+        desc: "面向群报数热门预约、选课与限额报名活动，按服务端开放状态智能轮询，开放瞬间按多志愿优先级顺序自动提交，内置防重复提交与超时自检。",
+        tags: ["群报数", "预约选课", "多志愿排序", "开放状态监听", "防重复提交"],
+        keywords: "群报数 预约 选课 抢名额 监听 qunbaoshu enroll qun100",
+        links: [
+          { label: "查看工具详情", url: "./tools/qunbaoshu-enroll/", style: "inverted", sameTab: true },
+          { label: "QQ 咨询接入", url: "http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes", style: "ghost" }
+        ]
+      },
+      {
+        id: "wechat-forms-pack",
+        source: "official",
+        sourceLabel: "官方规划",
+        platform: "高频表单 / 接龙工具",
+        category: "form",
+        categoryLabel: "表单 / 接龙",
+        name: "常见微信接龙与在线问卷快填套件",
+        status: "soon",
+        statusLabel: "即将上线",
+        featured: false,
+        accessType: "规划开发中",
+        priceSummary: "即将开放内测",
+        cover: "",
+        coverKicker: "ROADMAP · FORMS & SURVEYS",
+        coverHeadline: "接龙 / 问卷模板一键预填",
+        coverSub: "常用个人资料复用 · 历史表单直达 · 提交前可视化预览",
+        desc: "针对日常高频接龙、周期登记与在线问卷表单，支持常用个人资料模板预填、历史表单快捷复用与提交前完整预览，减少重复手动录入。",
+        tags: ["接龙快填", "问卷填报", "常用模板", "网页直用"],
+        keywords: "接龙 问卷 表单 自动填报 登记 填表工具",
+        links: [
+          { label: "催更 / 提新平台需求", url: "https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml", style: "ghost" }
+        ]
+      },
+      {
+        id: "community-submissions-slot",
+        source: "community",
+        sourceLabel: "社区共建 · 开放投稿",
+        platform: "全平台填报 / 打卡 / 考勤工具",
+        category: "community",
+        categoryLabel: "社区分享",
+        name: "欢迎投稿分享你用过或开发的填报工具",
+        status: "open",
+        statusLabel: "长期征集",
+        featured: false,
+        accessType: "免费收录展示",
+        priceSummary: "开源 / 网页工具均可",
+        cover: "",
+        coverKicker: "COMMUNITY SUBMISSIONS OPEN",
+        coverHeadline: "提交你的工具 · 免费收录展示",
+        coverSub: "支持 Issue 表单 30 秒投稿或直接提 PR · 保留作者署名与项目直链",
+        desc: "无论你是开源作者还是热心用户，只要是好用的微信/网页填报、打卡、问卷或表单效率工具，均可提交投稿；审核确认安全可靠后将免费收录至本聚合大厅。",
+        tags: ["社区分享", "开源收录", "署名直链", "30秒投稿"],
+        keywords: "社区 投稿 分享 开源 填报工具 打卡工具 awesome",
+        links: [
+          { label: "一键投稿分享工具", url: "https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=submit-tool.yml", style: "inverted" },
+          { label: "查看收录规范", url: "https://github.com/naxidaloli/awesome-checkin-tools/blob/main/CONTRIBUTING.md", style: "ghost" }
+        ]
+      }
+    ];
+
+    let ALL_TOOLS = FALLBACK_TOOLS;
+    let currentSource = "all";
+    let currentCategory = "all";
+    let currentQuery = "";
+
+    const gridEl = document.getElementById("toolsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const metricLiveCount = document.getElementById("metricLiveCount");
+    const metricTotalCount = document.getElementById("metricTotalCount");
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function updateMetrics() {
+      metricLiveCount.textContent = String(ALL_TOOLS.filter((t) => t.status === "live").length);
+      metricTotalCount.textContent = String(ALL_TOOLS.length);
+    }
+
+    function renderCover(item) {
+      if (item.cover) {
+        return `
+          <div class="tool-cover">
+            <img src="${escapeHtml(item.cover)}" alt="${escapeHtml(item.coverAlt || item.name)}" loading="lazy" />
+          </div>
+        `;
+      }
+      return `
+        <div class="tool-cover">
+          <div class="tool-cover-placeholder">
+            <span class="tool-cover-kicker">${escapeHtml(item.coverKicker || item.platform)}</span>
+            <div class="tool-cover-headline">${escapeHtml(item.coverHeadline || item.name)}</div>
+            <div class="tool-cover-sub">${escapeHtml(item.coverSub || item.accessType || "")}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTools() {
+      const q = currentQuery.trim().toLowerCase();
+      const list = ALL_TOOLS.filter((item) => {
+        if (currentSource === "official" && !(item.source === "official" && item.status === "live")) return false;
+        if (currentSource === "community" && item.source !== "community") return false;
+        if (currentSource === "soon" && item.status !== "soon") return false;
+        if (currentCategory !== "all" && item.category !== currentCategory) return false;
+        if (q) {
+          const hay = [
+            item.name,
+            item.platform,
+            item.desc,
+            item.categoryLabel,
+            item.sourceLabel,
+            item.priceSummary,
+            (item.tags || []).join(" "),
+            item.keywords || ""
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
+        }
+        return true;
+      });
+
+      if (!list.length) {
+        gridEl.innerHTML = `
+          <div class="empty-state">
+            <p style="margin:0 0 14px;font-size:15px;">当前筛选条件下暂无匹配工具。</p>
+            <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/issues/new?template=request-tool.yml" target="_blank" rel="noopener">反馈想支持的新平台</a>
+          </div>
+        `;
+        return;
+      }
+
+      gridEl.innerHTML = list.map((item) => {
+        const badgeClass =
+          item.source === "community"
+            ? "status-badge--community"
+            : item.status === "live"
+            ? "status-badge--official"
+            : "status-badge--soon";
+
+        const tagsHtml = (item.tags || []).map((t) => `<span class="tool-tag">${escapeHtml(t)}</span>`).join("");
+        const linksHtml = (item.links || []).map((lk) => {
+          const cls = lk.style === "inverted" ? "btn button-inverted" : "btn button-ghost-on-dark";
+          const targetAttr = lk.sameTab ? "" : ' target="_blank" rel="noopener"';
+          return `<a class="${cls}" href="${escapeHtml(lk.url)}"${targetAttr}>${escapeHtml(lk.label)}</a>`;
+        }).join("");
+
+        return `
+          <article class="tool-card ${item.featured ? "tool-card--featured" : ""}">
+            ${renderCover(item)}
+            <div class="tool-body">
+              <div class="tool-card-top">
+                <span class="tool-platform">${escapeHtml(item.platform)}</span>
+                <span class="status-badge ${badgeClass}">${escapeHtml(item.sourceLabel || item.statusLabel)}</span>
+              </div>
+              <h3 class="tool-name">${escapeHtml(item.name)}</h3>
+              <div class="tool-meta">
+                <span>${escapeHtml(item.categoryLabel || "")} · ${escapeHtml(item.accessType || "")}</span>
+                ${item.priceSummary ? `<span class="tool-price-pill">${escapeHtml(item.priceSummary)}</span>` : ""}
+              </div>
+              <p class="tool-desc">${escapeHtml(item.desc)}</p>
+              <div class="tool-tags">${tagsHtml}</div>
+              <div class="tool-links">${linksHtml}</div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function initCatalog() {
+      try {
+        const res = await fetch("./data/tools.json", { cache: "no-cache" });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && Array.isArray(data.tools) && data.tools.length) {
+            ALL_TOOLS = data.tools;
+          }
+        }
+      } catch (_) {
+        // Offline / file:// fallback already active
+      }
+      updateMetrics();
+      renderTools();
+    }
+
+    initCatalog();
+
+    document.querySelectorAll("[data-source]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-source]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentSource = btn.dataset.source;
+        renderTools();
+      });
+    });
+
+    document.querySelectorAll("[data-category]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-category]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCategory = btn.dataset.category;
+        renderTools();
+      });
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      currentQuery = e.target.value;
+      renderTools();
+    });
+
+    // Mobile drawer
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+    menuToggle.addEventListener("click", () => {
+      const open = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobileDrawer.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>

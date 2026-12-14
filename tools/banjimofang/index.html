@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>班级魔方 / 学工魔方自动签到与销假助手（多人版 + 单人版）· 工具详情与代理价</title>
+  <meta name="description" content="班级魔方、学工魔方、校园魔方自动签到与销假托管助手：提供 H5 多人托管版与小程序单人原生版，支持 7×24 定时自动 GPS 签到、图片签到、扫码绕过签到与销假代办。散客单人 0.5元/天、多人 3元/天，多人代理月卡低至 5元/月。" />
+  <meta name="keywords" content="班级魔方,学工魔方,校园魔方,班级魔方自动签到,学工魔方自动签到,班级魔方定位签到,班级魔方扫码签到,班级魔方销假,魔方云助手,BJMF,XGMF,banjimofang" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/logo.svg" alt="Awesome Checkin Tools" />
+        <span>checkin·hub</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="../../">← 返回全部工具</a>
+        <a href="#compare">双版本对比与限制</a>
+        <a href="#multi-proof">多人版实拍</a>
+        <a href="#single-proof">单人版实拍</a>
+        <a href="#pricing">散客与代理价</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn button-ghost-on-dark" href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener">链动小铺购卡</a>
+        <a class="btn button-inverted" href="https://class-cube.lvdpub.com/login/" target="_blank" rel="noopener">多人版主站</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a class="nav-item" href="../../">← 返回全部工具集合</a>
+      <a class="nav-item" href="#compare">多人版 vs 单人版对比与限制</a>
+      <a class="nav-item" href="#multi-proof">多人版 H5 实拍界面</a>
+      <a class="nav-item" href="#single-proof">单人版小程序实拍界面</a>
+      <a class="nav-item" href="#pricing">散客价与代理拿货价</a>
+      <div class="cta-row" style="margin-top:8px">
+        <a class="btn button-inverted" href="https://class-cube.lvdpub.com/login/" target="_blank" rel="noopener">多人版主站</a>
+        <a class="btn button-ghost-on-dark" href="https://class-miniapp.lavender8.top/" target="_blank" rel="noopener">单人版主站</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Band 1: Dark Hero -->
+  <section class="band band--dark band--compact">
+    <div class="container">
+      <a class="breadcrumb" href="../../">← 返回全部填报工具集合</a>
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-pill">官方自研 · 双版本</span>
+            <span>班级魔方 · 学工魔方 · 校园魔方</span>
+          </div>
+          <h1 class="hero-title hero-title--sub">班级魔方 / 学工魔方<span class="chip-lime-keyword">自动签到</span>与销假助手</h1>
+          <p class="hero-lede">
+            同时提供<strong>「多人版（H5 网页托管）」</strong>与<strong>「单人版（小程序原生）」</strong>两套独立线路。完整覆盖 GPS 定位签到、图库随机拍照签到、7 位编号扫码签到、7×24 定时自动签到与定位销假代办。
+          </p>
+          <div class="cta-row">
+            <a class="btn button-inverted" href="https://class-cube.lvdpub.com/login/" target="_blank" rel="noopener">多人版主站（H5）</a>
+            <a class="btn button-ghost-on-dark" href="https://class-miniapp.lavender8.top/" target="_blank" rel="noopener">单人版主站（小程序）</a>
+            <a class="btn button-ghost-on-dark" href="#pricing">查看散客与代理价</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">2 套版本</div>
+              <div class="metric-label">多人 H5 + 单人原生</div>
+            </div>
+            <div>
+              <div class="metric-val">¥0.5 / 天起</div>
+              <div class="metric-label">单人版体验 · 多人代理起拿</div>
+            </div>
+            <div>
+              <div class="metric-val">¥5 / 月起</div>
+              <div class="metric-label">多人版 10 个起拿代理价</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-bar">
+            <span>class-cube.lvdpub.com · 魔方云助手</span>
+            <span>点击图片放大预览</span>
+          </div>
+          <img src="./assets/multi-01-landing.jpg" alt="班级魔方自动签到多人版首页预览" data-zoom="魔方云助手（多人版 H5）首页界面" />
+          <div class="hero-visual-caption">
+            <span>多人版：国际主站 + 国内优化副站互通</span>
+            <span>单人版：国内主站 + 国际备站互通</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Night — Version Comparison & Explicit Single-User Limitations -->
+  <section class="band band--night" id="compare">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">EDITION COMPARISON &amp; LIMITS</div>
+          <h2 class="section-title">多人版 vs 单人版核心区别（选购前必看）</h2>
+          <p class="section-desc">
+            两套版本针对不同预算与使用场景独立构建。下单前请先仔细核对<strong>单人版的使用限制</strong>，避免买错版本。
+          </p>
+        </div>
+        <div class="cta-row">
+          <a class="btn button-ghost-on-dark" href="https://essay.lvdpub.com/s/0a955u2k?code=8K8MB" target="_blank" rel="noopener">多人版图文教程</a>
+          <a class="btn button-ghost-on-dark" href="https://essay.lvdpub.com/s/mjba44o0?code=xZHms" target="_blank" rel="noopener">单人版图文教程</a>
+        </div>
+      </div>
+
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>对比维度</th>
+              <th>多人版 · H5 网页托管（全功能主力）</th>
+              <th>单人版 · 小程序原生（高性价比自用）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>在线访问入口</td>
+              <td>
+                主站：<a href="https://class-cube.lvdpub.com/login/" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">class-cube.lvdpub.com</a><br />
+                副站：<a href="https://class-cube.lavender8.top/login/" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">class-cube.lavender8.top</a>
+              </td>
+              <td>
+                主站：<a href="https://class-miniapp.lavender8.top/" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">class-miniapp.lavender8.top</a><br />
+                备站：<a href="https://class-miniapp.lvdpub.com/" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">class-miniapp.lvdpub.com</a>
+              </td>
+            </tr>
+            <tr>
+              <td>适配平台</td>
+              <td><strong>班级魔方 + 学工魔方 + 校园魔方</strong></td>
+              <td><strong>仅支持 班级魔方 + 学工魔方</strong>（不支持校园魔方）</td>
+            </tr>
+            <tr>
+              <td>账号托管数量</td>
+              <td><strong>支持多人同时托管</strong>：一个后台可绑定多个魔方账号，支持同班/跨账号多选批量签到</td>
+              <td><strong>严格限单人使用</strong>：每个网站账户固定绑定 1 个本人微信登录态，无法代挂多位同学</td>
+            </tr>
+            <tr>
+              <td>扫码登录方式</td>
+              <td>支持现场扫码 + <strong>支持生成「分享扫码链接」发给异地好友代扫绑定</strong>，支持手动 Cookie</td>
+              <td><strong>仅限本人用微信「扫一扫」直接扫码</strong>，切勿截图识别；不支持生成分享链接远程代扫</td>
+            </tr>
+            <tr>
+              <td>定位与图片签到</td>
+              <td>高德地图自由配置多套常用位置并绑定班级；支持手动多选批量 GPS、图库随机/临时传图</td>
+              <td>自动识别服务端围栏中心；单身份备用图库上限 <strong>5 张</strong>（超 5MB 自动压缩）</td>
+            </tr>
+            <tr>
+              <td>扫码签到与定时</td>
+              <td>支持填入 7 位 <code>punch_id</code> 脱离教师动态二维码批量签；7×24 定时自动签到 + 随机延迟</td>
+              <td>支持填入 7 位 <code>punch_id</code> 单人扫码签；支持按星期/时间定时自动签到与窗口重试</td>
+            </tr>
+            <tr>
+              <td>销假功能</td>
+              <td>支持班级魔方 / 学工魔方销假（位置选点 + 图库附件）</td>
+              <td>支持销假与图库附件（当前标注为<strong>测试中</strong>）</td>
+            </tr>
+            <tr>
+              <td>适合人群</td>
+              <td>宿舍合买、班级代管、异地帮朋友签到、校园代理拿货分销</td>
+              <td>仅给自己签到、预算敏感、或当 H5 路线遇阻时的原生备用方案</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="limit-callout">
+        <h3>⚠️ 单人版（MiNiAPP 小程序版）购买前必读限制</h3>
+        <ul>
+          <li><strong>1. 严格限制单人单微信态</strong>：每个网站账号固定对应 1 份本人微信登录态，<strong>无法同时代管多名同学的账号</strong>，也不支持跨账号勾选批量签到；如需给多人/宿舍一起签，请直接选择「多人版（H5）」。</li>
+          <li><strong>2. 扫码方式硬限制</strong>：登录二维码<strong>必须使用手机微信「扫一扫」直接扫描</strong>，<strong>切勿截图相册识别</strong>（微信会风控拦截），且<strong>不支持</strong>像多人版那样复制分享链接发给异地好友代扫。</li>
+          <li><strong>3. 平台与配额限制</strong>：仅适配「班级魔方」与「学工魔方」（<strong>不含校园魔方</strong>）；备用图库最多保存 5 张图片；销假功能目前标注为测试中。</li>
+          <li><strong>4. 单天版本无售后</strong>：无论是单人版还是多人版，<strong>所有单日卡均不提供人工售后</strong>，请务必先阅读图文教程再下单自助使用。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Dark — Multi-User (H5) Real Screenshots -->
+  <section class="band band--dark" id="multi-proof">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">MULTI-USER EDITION · H5 WEB</div>
+          <h2 class="section-title">多人版（H5 网页托管）核心界面实拍</h2>
+          <p class="section-desc">
+            支持多账号集中管理、异地分享链接扫码、高德地图配置常用位置、跨账号批量 GPS/拍照/扫码签到以及 7×24 自动定时任务。点击任意图片可全屏放大。
+          </p>
+        </div>
+        <a class="btn button-ghost-on-dark" href="https://essay.lvdpub.com/s/0a955u2k?code=8K8MB" target="_blank" rel="noopener">多人版完整教程</a>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/multi-02-qr-share.jpg" alt="多人版扫码登录与复制分享链接" data-zoom="多人版 STEP 01：微信扫码绑定账号，或点击左下角「复制分享链接」发给异地好友代扫" />
+          </div>
+          <div class="shot-body">
+            <h3>现场扫码 + 异地分享链接代扫</h3>
+            <p>好友在身边直接扫码添加；不在身边点击「复制分享链接」，对方在自己设备打开扫码即可绑定进你的托管后台。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/multi-03-location-map.jpg" alt="高德地图签到位置配置" data-zoom="多人版 STEP 02：输入学校/教学楼一键解析经纬度，拖动地图标点微调并保存为默认位置" />
+          </div>
+          <div class="shot-body">
+            <h3>高德地图选点 + 多位置共享复用</h3>
+            <p>输入地址一键解析经纬度并拖动地图微调，可为不同班级、不同校区保存多套位置配置，重复使用无需反复定位。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/multi-04-batch-checkin.jpg" alt="跨账号多选班级批量手动签到" data-zoom="多人版 STEP 03：跨账号勾选多个班级一次性批量执行签到，支持账号图库随机抽图或粘贴本地图" />
+          </div>
+          <div class="shot-body">
+            <h3>跨账号批量勾选签到 + 图库随机传图</h3>
+            <p>可一键全选或勾选同班/跨账号多个班级同步执行，拍照签到支持从账号图库随机抽图或直接 Ctrl+V 粘贴上传。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/multi-05-scan-punchid.jpg" alt="填入7位punch_id扫码签到" data-zoom="多人版扫码签到：填入签到通知链接末尾 7 位 punch_id 即可脱离教师动态二维码完成签到" />
+          </div>
+          <div class="shot-body">
+            <h3>脱离教师动态码：7 位编号扫码签到</h3>
+            <p>按教程获取签到通知链接末尾 7 位 <code>punch_id</code> 填入后台，即可脱离教师端动态二维码完成签到，支持多域名切换。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/multi-06-auto-schedule.jpg" alt="7x24自动定时签到任务列表" data-zoom="多人版 STEP 04：按账号、班级、星期与精确分钟创建 7×24 全自动定时签到任务" />
+          </div>
+          <div class="shot-body">
+            <h3>7×24 全自动定时签到任务</h3>
+            <p>按星期一至星期日与精确分钟配置定时计划，到点自动执行 GPS / 图片签到，每次执行时间与结果全程可查。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/single-05-result.jpg" alt="班级魔方与学工魔方真实签到落地效果" data-zoom="班级魔方 / 学工魔方端真实签到落地实拍：详情已签名单、地图围栏定位、拍照记录与考勤已签到状态" />
+          </div>
+          <div class="shot-body">
+            <h3>魔方端真实落地实拍确认</h3>
+            <p>签到完成后，教师端/学生端实时显示已签状态、准确落在围栏内的地图坐标与清晰的拍照签到记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Night — Single-User (MiNiAPP) Real Screenshots -->
+  <section class="band band--night" id="single-proof">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">SINGLE-USER EDITION · MINIAPP NATIVE</div>
+          <h2 class="section-title">单人版（小程序原生）核心界面实拍</h2>
+          <p class="section-desc">
+            不依赖 H5 浏览器 Cookie，直连微信小程序原生链路；自动识别服务端围栏中心，支持单人自用手动/定时 GPS、扫码签到与销假（测试中）。
+          </p>
+        </div>
+        <a class="btn button-ghost-on-dark" href="https://essay.lvdpub.com/s/mjba44o0?code=xZHms" target="_blank" rel="noopener">单人版完整教程</a>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/single-01-landing.jpg" alt="单人版小程序原生首页" data-zoom="单人版（MiNiAPP 小程序原生）主站首页" />
+          </div>
+          <div class="shot-body">
+            <h3>小程序原生路线首页</h3>
+            <p>独立原生协议实现，同时适配班级魔方与学工魔方双通道，适合个人低预算自用或作为 H5 通道备用线。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/single-02-qr-scan.jpg" alt="单人版微信扫一扫身份管理" data-zoom="单人版小程序身份管理：必须使用本人微信扫一扫直接扫描，切勿截图识别" />
+          </div>
+          <div class="shot-body">
+            <h3>本人微信扫一扫绑定身份</h3>
+            <p>自动探测同一微信下的班级魔方与学工魔方课程并隔离管理（注意：必须现场扫一扫，不支持截图识别或远程分享链接）。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/single-03-gps-checkin.jpg" alt="单人版课程驱动手动GPS与图片池签到" data-zoom="单人版进行中任务与手动签到：自动读取服务端围栏中心，支持 5 张图库随机/指定或临时传图" />
+          </div>
+          <div class="shot-body">
+            <h3>课程驱动：自动识别围栏中心 + 5 张图库</h3>
+            <p>点击课程「查看任务」自动锁定来源与围栏中心，支持从 5 张个人图库中随机/指定选图，无活跃任务时可手填 <code>punch_id</code> 扫码签。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/single-04-leave.jpg" alt="单人版定位销假与附件提交界面" data-zoom="单人版销假（测试中）：拉取已批准可销假条，高德地图选点微调坐标并附带图库附件提交" />
+          </div>
+          <div class="shot-body">
+            <h3>高德地图定位销假 + 附件提交（测试中）</h3>
+            <p>选择班级自动加载可销假条，支持地址解析与地图拖拽微调坐标，并可选取图库图片作为销假附件一并提交。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Light Canvas — Retail Pricing & Multi-User Agency Wholesale Tiers -->
+  <section class="band band--light" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">RETAIL &amp; AGENCY WHOLESALE PRICING</div>
+          <h2 class="section-title">散客自助价与多人版代理拿货价</h2>
+          <p class="section-desc">
+            个人使用可前往链动小铺自助购卡，代理批量拿货直接联系 QQ <code>2859906711</code> 或 Telegram <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener" style="text-decoration:underline;color:#1f1633;font-weight:600">@ZiChuanFeng</a>。<strong>重要提示：所有单天版本均无售后，请全程看教程自助操作。</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Retail Section (2 columns: Multi vs Single) -->
+      <div class="pricing-subhead" style="margin-top:0">
+        <h3>一、个人散客价（自助购卡）</h3>
+        <span>下单入口：<a href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener" style="text-decoration:underline;color:#1f1633;font-weight:600">链动小铺自助发卡站</a></span>
+      </div>
+      <div class="pricing-grid pricing-grid--2">
+        <div class="card-pricing">
+          <div class="pricing-kicker">
+            <span>MULTI-USER RETAIL · H5 网页版</span>
+          </div>
+          <h3 class="pricing-tier">多人版（不限人数托管）</h3>
+          <div class="pricing-amount">
+            <span class="num">¥25</span>
+            <span class="unit">/ 月 · 单日 ¥3 / 天</span>
+          </div>
+          <span class="pricing-min">全功能主力版 · 班级/学工/校园魔方</span>
+          <p class="pricing-warn">注意：¥3/天 单天版本无售后，请看多人版图文教程自助操作。</p>
+          <ul class="pricing-list">
+            <li>支持多人多账号同时托管、同班跨账号批量签到</li>
+            <li>支持「复制分享链接」发给异地好友代扫登录</li>
+            <li>高德地图多位置配置 + 7×24 定时自动签到 + 销假</li>
+            <li>主站（国际）+ 副站（国内优化）双线路互通</li>
+          </ul>
+          <a class="btn button-primary pricing-cta" href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener">前往链动小铺购买多人版</a>
+        </div>
+
+        <div class="card-pricing">
+          <div class="pricing-kicker">
+            <span>SINGLE-USER RETAIL · 小程序原生版</span>
+          </div>
+          <h3 class="pricing-tier">单人版（仅限本人单号使用）</h3>
+          <div class="pricing-amount">
+            <span class="num">¥15</span>
+            <span class="unit">/ 月 · 单日 ¥0.5 / 天</span>
+          </div>
+          <span class="pricing-min">高性价比自用 · 仅班级/学工魔方</span>
+          <p class="pricing-warn">限制提醒：仅限单人单微信使用，必须微信「扫一扫」（切勿截图识别，无远程分享链接）；单天 ¥0.5 无售后，请看教程。</p>
+          <ul class="pricing-list">
+            <li>走小程序原生通道，自动识别围栏中心与课程任务</li>
+            <li>支持单人 GPS / 拍照（5 张图库）/ 扫码 / 定时自动签到</li>
+            <li>支持定位销假（测试中），适合个人低预算自用</li>
+            <li>国内优化主站 + 国际备站双线路互通</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener">前往链动小铺购买单人版</a>
+        </div>
+      </div>
+
+      <!-- Agency Wholesale Section (4 columns for Multi-User Agency Tiers) -->
+      <div class="pricing-subhead">
+        <h3>二、多人版代理拿货价（批量渠道专享）</h3>
+        <span>量大免手续费直拿 · 联系 QQ <code>2859906711</code> 或 TG <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener" style="text-decoration:underline;color:#1f1633;font-weight:600">@ZiChuanFeng</a></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>AGENCY DAILY</span></div>
+          <h3 class="pricing-tier">多人版 · 单日代理</h3>
+          <div class="pricing-amount"><span class="num">¥0.5</span><span class="unit">/ 天</span></div>
+          <span class="pricing-min">4 个起拿</span>
+          <p class="pricing-warn">单天版本无售后，请引导终端用户看图文教程自助操作。</p>
+          <ul class="pricing-list">
+            <li>多人 H5 完整功能 24 小时有效</li>
+            <li>极致拿货底价，适合短期跑量 / 应急分销</li>
+            <li>整组批量提码，按需分发</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 拿单日 4+ 档</a>
+        </div>
+
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>STARTER AGENCY</span></div>
+          <h3 class="pricing-tier">多人版 · 入门月卡</h3>
+          <div class="pricing-amount"><span class="num">¥15</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">2 个起拿</span>
+          <ul class="pricing-list">
+            <li>多人 H5 托管版（散客价 ¥25/月）</li>
+            <li>低门槛起步，适合宿舍/小圈子试水分销</li>
+            <li>主副双线路稳定运行，支持异地代扫</li>
+            <li>常规代理对接与使用解答</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 拿月卡 2+ 档</a>
+        </div>
+
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>GROWTH AGENCY</span></div>
+          <h3 class="pricing-tier">多人版 · 进阶月卡</h3>
+          <div class="pricing-amount"><span class="num">¥10</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">4 个起拿</span>
+          <ul class="pricing-list">
+            <li>相比散客价直降 60%，利润空间充足</li>
+            <li>适合班级/校园渠道稳定出货</li>
+            <li>支持链动小铺分销或直联系免手续费拿货</li>
+            <li>提供代理对接与版本更新同步</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 拿月卡 4+ 档</a>
+        </div>
+
+        <div class="card-pricing-featured">
+          <div class="pricing-kicker">
+            <span>CORE CHANNEL</span>
+            <span class="pricing-badge">最推荐</span>
+          </div>
+          <h3 class="pricing-tier">多人版 · 核心月卡</h3>
+          <div class="pricing-amount"><span class="num">¥5</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">10 个起拿</span>
+          <ul class="pricing-list">
+            <li>核心渠道最低底价，最高代理利润空间</li>
+            <li>批量整组出货，免平台手续费直拿</li>
+            <li>覆盖班级/学工/校园魔方全系多账号托管</li>
+            <li>后续工具矩阵老代理优先享同级底价</li>
+          </ul>
+          <a class="btn button-inverted pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">联系开通核心代理</a>
+        </div>
+      </div>
+
+      <div class="agency-notes">
+        <div class="agency-note">
+          <h4>单天版本一律无售后</h4>
+          <p>无论是散客单日卡（多人 ¥3 / 单人 ¥0.5）还是代理单日（¥0.5，4 个起拿），均不提供一对一人工售后，请提前阅读对应图文教程。</p>
+        </div>
+        <div class="agency-note">
+          <h4>双线路容灾，账号互通</h4>
+          <p>多人版与单人版均配备「国内优化 + 国际线路」双入口，任一线路访问波动时可无缝切另一条，同一账号密码直接登录。</p>
+        </div>
+        <div class="agency-note">
+          <h4>多渠道联系拿货</h4>
+          <p>自助小额可直接走链动小铺，批量拿货免手续费请联系 QQ <code>2859906711</code> 或 Telegram <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener" style="text-decoration:underline;color:#1f1633;font-weight:600">@ZiChuanFeng</a>。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 6: Closing -->
+  <section class="band band--night band--compact">
+    <div class="container">
+      <div class="closing-box">
+        <h2 class="section-title">按需选择多人版或单人版，告别手动盯点签到</h2>
+        <p class="section-desc">建议先看对应图文教程确认流程，再按需自助购卡或联系代理批量拿货。</p>
+        <div class="cta-row">
+          <a class="btn button-inverted" href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener">前往链动小铺购卡</a>
+          <a class="btn button-ghost-on-dark" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">代理拿货 QQ：2859906711</a>
+          <a class="btn button-ghost-on-dark" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG：@ZiChuanFeng</a>
+          <a class="btn button-ghost-on-dark" href="../../">← 返回全部工具集合</a>
+        </div>
+        <div class="notice-box">
+          <strong>重要提醒：</strong><br />
+          1. 本工具（多人版 H5 与单人版小程序）为非开源效率工具展示页，不公开服务端及核心协议源码，谢绝索要源码。<br />
+          2. <strong>单人版限制明确告知</strong>：仅限单人单微信使用，必须微信扫一扫登录（切勿截图识别，不支持远程分享代扫），仅适配班级魔方与学工魔方（不含校园魔方）。<br />
+          3. <strong>单天版本（含散客与代理单日档）均无人工售后</strong>，请务必对照教程自助操作；仅限用于本人或已获授权账号的个人效率辅助。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-squiggle" aria-hidden="true">
+    <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+      <path d="M0 9 Q 36 1, 72 9 T 144 9 T 216 9 T 288 9 T 360 9 T 432 9 T 504 9 T 576 9 T 648 9 T 720 9 T 792 9 T 864 9 T 936 9 T 1008 9 T 1080 9 T 1152 9 T 1224 9 T 1296 9 T 1368 9 T 1440 9" fill="none" stroke="#c2ef4e" stroke-width="2.5" />
+    </svg>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Awesome Checkin Tools · 班级魔方 / 学工魔方详页</span>
+      <div class="footer-links">
+        <a href="../../">工具集合首页</a>
+        <a href="https://class-cube.lvdpub.com/login/" target="_blank" rel="noopener">多人版主站</a>
+        <a href="https://class-miniapp.lavender8.top/" target="_blank" rel="noopener">单人版主站</a>
+        <a href="https://pay.ldxp.cn/shop/5C5KJTWT/moun78" target="_blank" rel="noopener">链动小铺</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxCaption"></span>
+        <button class="btn button-ghost-on-dark" id="lightboxClose" type="button">关闭 (ESC)</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+    menuToggle.addEventListener("click", () => {
+      const open = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobileDrawer.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    document.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.getAttribute("src");
+        lightboxImg.alt = img.getAttribute("alt") || "";
+        lightboxCaption.textContent = img.getAttribute("data-zoom") || "";
+        lightbox.classList.add("open");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox(); });
+  </script>
+</body>
+</html>

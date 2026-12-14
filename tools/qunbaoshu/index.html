@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>群报数自动签到与定位水印打卡助手 · 工具详情与代理拿货价</title>
+  <meta name="description" content="微信小程序「群报数」网页端高效打卡助手：覆盖指定地点定位、当前位置定位、8套官方水印像素级拟合、扫码/指定Wi-Fi签到、不限次历史补卡与本人核销。代理拿货 5~15 元/月，单日 0.5 元/天。" />
+  <meta name="keywords" content="群报数,群报数打卡,群报数自动签到,群报数定位打卡,群报数水印拍照,群报数补卡,群报数核销,群报数WiFi签到,群报数网页版,qunbaoshu,QBS" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/logo.svg" alt="Awesome Checkin Tools" />
+        <span>checkin·hub</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="../../">← 返回全部工具</a>
+        <a href="#proof">水印与实拍</a>
+        <a href="#steps">四步上手</a>
+        <a href="#pricing">代理拿货价</a>
+        <a href="https://essay.lvdpub.com/s/pemv8nhf?code=PcBkg" target="_blank" rel="noopener">图文教程</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn button-ghost-on-dark" href="https://pay.ldxp.cn/shop/5C5KJTWT/j47u6k" target="_blank" rel="noopener">自助购卡</a>
+        <a class="btn button-inverted" href="https://qbs-reports.lvdpub.com" target="_blank" rel="noopener">打开主站</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a class="nav-item" href="../../">← 返回全部工具集合</a>
+      <a class="nav-item" href="#proof">功能界面与水印实拍</a>
+      <a class="nav-item" href="#steps">四步上手流程</a>
+      <a class="nav-item" href="#pricing">代理拿货价</a>
+      <a class="nav-item" href="https://essay.lvdpub.com/s/pemv8nhf?code=PcBkg" target="_blank" rel="noopener">保姆级图文教程</a>
+      <div class="cta-row" style="margin-top:8px">
+        <a class="btn button-inverted" href="https://qbs-reports.lvdpub.com" target="_blank" rel="noopener">打开主站</a>
+        <a class="btn button-ghost-on-dark" href="https://pay.ldxp.cn/shop/5C5KJTWT/j47u6k" target="_blank" rel="noopener">自助购卡</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Band 1: Dark Hero -->
+  <section class="band band--dark band--compact">
+    <div class="container">
+      <a class="breadcrumb" href="../../">← 返回全部填报工具集合</a>
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-pill">官方自研 · 主推</span>
+            <span>微信小程序 · 群报数</span>
+          </div>
+          <h1 class="hero-title hero-title--sub">群报数自动签到与<span class="chip-lime-keyword">水印定位</span>打卡助手</h1>
+          <p class="hero-lede">
+            手机与电脑浏览器免安装直用。完整适配群报数「指定地点定位」「当前位置定位」「8 套官方水印拍照拟合」「扫码参与」「连接指定 Wi-Fi 签到」「不限次历史补卡」与「本人核销/撤回」，一人一码独立空间隔离。
+          </p>
+          <div class="cta-row">
+            <a class="btn button-inverted" href="https://qbs-reports.lvdpub.com" target="_blank" rel="noopener">进入国际主站</a>
+            <a class="btn button-ghost-on-dark" href="https://qbs-reports.lavender8.top" target="_blank" rel="noopener">进入国内优化副站</a>
+            <a class="btn button-ghost-on-dark" href="#pricing">查看代理拿货价</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">8 套</div>
+              <div class="metric-label">官方水印模板拟合</div>
+            </div>
+            <div>
+              <div class="metric-val">¥5 / 月起</div>
+              <div class="metric-label">8 个起拿核心代理价</div>
+            </div>
+            <div>
+              <div class="metric-val">¥0.5 / 天</div>
+              <div class="metric-label">单日自助体验价</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-bar">
+            <span>qbs-reports.lvdpub.com</span>
+            <span>点击图片放大预览</span>
+          </div>
+          <img src="./assets/02-landing-hero.png" alt="群报数自动签到工具主站预览" data-zoom="群报数自动签到与定位水印打卡助手主站首页" />
+          <div class="hero-visual-caption">
+            <span>主站 / 副站双线路数据完全互通</span>
+            <span>未首次使用不计费</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Dark Night — Watermark Comparison & 6 Core Screenshots -->
+  <section class="band band--night" id="proof">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">REAL SCREENSHOTS &amp; WATERMARK PROOF</div>
+          <h2 class="section-title">功能界面与实拍效果展示</h2>
+          <p class="section-desc">
+            直接看实拍运行界面与群报数微信小程序端落地结果，点击任意图片可全屏放大细看细节。
+          </p>
+        </div>
+        <a class="btn button-ghost-on-dark" href="https://github.com/naxidaloli/awesome-checkin-tools/blob/main/tools/qunbaoshu/README.md" target="_blank" rel="noopener">GitHub 14图详页</a>
+      </div>
+
+      <div class="gallery-feature">
+        <div class="gallery-feature-head">
+          <div>
+            <h3>群报数官方水印像素级拟合对照（8 套模板 · 左拟合 vs 右官方实拍）</h3>
+            <p>自动还原群报数官方时间、定位、标题与自定义巡检/学习字段，字体字距与底标校准，点击图片放大对比。</p>
+          </div>
+          <a class="btn button-ghost-on-dark" href="https://essay.lvdpub.com/s/pemv8nhf?code=PcBkg" target="_blank" rel="noopener">查看图文教程</a>
+        </div>
+        <div style="background:#120c1d;padding:16px;display:flex;justify-content:center;">
+          <img src="./assets/06-watermark-compare.jpg" alt="群报数官方水印 8 套模板拟合对照图" data-zoom="群报数 8 套官方水印模板实拍对照（左侧拟合效果 vs 右侧小程序官方实拍）" style="max-height:760px;width:auto;border-radius:8px;cursor:zoom-in;" />
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/01-scenes-overview.jpg" alt="群报数五大打卡场景覆盖" data-zoom="群报数五大高频场景覆盖：指定地点、当前定位、水印拍照、扫码参与、指定 Wi-Fi" />
+          </div>
+          <div class="shot-body">
+            <h3>五大高频打卡场景全覆盖</h3>
+            <p>指定地点围栏、仅限当前位置、水印拍照打卡、扫码限制与指定 Wi-Fi 签到全部支持，贴入链接或活动 ID 即可填写。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/09-map-picker.png" alt="高德地图精准选点" data-zoom="高德地图地址解析、标点拖拽微调与常用地址保存" />
+          </div>
+          <div class="shot-body">
+            <h3>高德地图自由选点 + 常用地址库</h3>
+            <p>支持输入地址一键解析经纬度、地图拖动微调坐标，并保存最多 20 个常用地址，下次打开下拉秒选。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/08-fixed-location.png" alt="固定围栏与自动水印打卡界面" data-zoom="固定围栏定位自动读取 + 自动添加时间/定位水印上传" />
+          </div>
+          <div class="shot-body">
+            <h3>固定围栏自动读取 + 预览确认</h3>
+            <p>自动读取题目预设经纬度与允许范围，图片自动加水印直传，提交前支持「预览提交体 + 二次确认」防误交。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/07-watermark-photo.png" alt="纯拍照水印自动补全地址" data-zoom="纯拍照打卡自动匹配或手选定位水印地址" />
+          </div>
+          <div class="shot-body">
+            <h3>纯拍照水印智能补全定位文本</h3>
+            <p>针对无围栏但需要地点水印的表单，自动引导选用常用地址或填写当前地址，一键合成官方同款水印上传。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/10-patch-backfill.png" alt="周期补卡补签界面" data-zoom="历史周期补卡：自动识别可补窗口与推荐可补日期，不限次数补签" />
+          </div>
+          <div class="shot-body">
+            <h3>周期历史补卡（不限次数补签）</h3>
+            <p>自动读取活动可补日期窗口与服务端推荐周期，漏打的日期一键补齐，并自动同步补签历史名单。</p>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-media">
+            <img src="./assets/13-result-miniprogram.jpg" alt="群报数微信小程序端真实落地效果" data-zoom="群报数微信小程序端真实提交效果：已定位记录、水印大图、已核销状态" />
+          </div>
+          <div class="shot-body">
+            <h3>小程序端真实落地与本人核销</h3>
+            <p>提交后小程序实时可见已定位记录、官方同款水印照片与已核销状态；亦支持在网页端一键核销、取消或删除本人记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Dark — 4 Steps Quickstart -->
+  <section class="band band--dark band--compact" id="steps">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">QUICK START</div>
+          <h2 class="section-title">四步快速上手</h2>
+          <p class="section-desc">完整图文指引与「发布者禁止分享」抓活动 ID 教程请查看：<a href="https://essay.lvdpub.com/s/pemv8nhf?code=PcBkg" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">群报数保姆级使用说明</a></p>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>授权码进入空间</h3>
+          <p>打开主站或国内优化副站，输入授权码进入独立填写空间；首次登录才开始倒计时。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>扫码绑定群报数</h3>
+          <p>微信扫码登录自己的群报数账号，个人凭据隔离保存，支持在线续期与换端同步。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>粘贴分享短链</h3>
+          <p>复制群报数分享链接粘贴解析；遇到「禁止分享」时按教程填入活动 ID 同样支持。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>预览并确认提交</h3>
+          <p>自动读取围栏或地图选点、自动拟合上传水印图，预览提交体无误后确认提交。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Light Canvas — Agency Wholesale Pricing -->
+  <section class="band band--light" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">AGENCY &amp; WHOLESALE PRICING</div>
+          <h2 class="section-title">透明代理拿货价，按需提码零损耗</h2>
+          <p class="section-desc">
+            全线授权码均为<strong>首次登录才开始计时</strong>，未使用绝不过期。散客体验可直接自助下单，代理批量拿货联系 QQ <code>2859906711</code> 或 Telegram <a href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener" style="text-decoration:underline;color:#1f1633;font-weight:600">@ZiChuanFeng</a>。
+          </p>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>STARTER AGENCY</span></div>
+          <h3 class="pricing-tier">月卡 · 代理入门</h3>
+          <div class="pricing-amount"><span class="num">¥15</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">1 个起拿</span>
+          <ul class="pricing-list">
+            <li>零门槛拿货，个人 / 小规模试水首选</li>
+            <li>首次激活后开始 30 天倒计时</li>
+            <li>全功能可用：定位 / 水印 / 补卡 / 核销</li>
+            <li>主站 + 国内优化副站双线通用</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">QQ 拿货咨询</a>
+        </div>
+
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>GROWTH AGENCY</span></div>
+          <h3 class="pricing-tier">月卡 · 进阶代理</h3>
+          <div class="pricing-amount"><span class="num">¥10</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">3 个起拿</span>
+          <ul class="pricing-list">
+            <li>单价直降 33%，适合班级 / 社群分销</li>
+            <li>支持批量整组出码，囤码不扣时长</li>
+            <li>一人一码独立空间，完全隔离不串号</li>
+            <li>常规使用问题与代理对接支持</li>
+          </ul>
+          <a class="btn button-outline-on-light pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">联系拿 3+ 档</a>
+        </div>
+
+        <div class="card-pricing-featured">
+          <div class="pricing-kicker">
+            <span>CORE CHANNEL</span>
+            <span class="pricing-badge">最推荐</span>
+          </div>
+          <h3 class="pricing-tier">月卡 · 核心代理</h3>
+          <div class="pricing-amount"><span class="num">¥5</span><span class="unit">/ 月</span></div>
+          <span class="pricing-min">8 个起拿</span>
+          <ul class="pricing-list">
+            <li>核心渠道最低拿货价，高利润空间</li>
+            <li>批量生成一键分发，零库存过期风险</li>
+            <li>优先同步工具更新与新项目内测资格</li>
+            <li>后续工具矩阵老代理优先享渠道底价</li>
+          </ul>
+          <a class="btn button-inverted pricing-cta" href="http://wpa.qq.com/msgrd?v=3&uin=2859906711&site=qq&menu=yes" target="_blank" rel="noopener">联系开通核心代理</a>
+        </div>
+
+        <div class="card-pricing">
+          <div class="pricing-kicker"><span>DAILY PASS</span></div>
+          <h3 class="pricing-tier">单日体验 / 跑量卡</h3>
+          <div class="pricing-amount"><span class="num">¥0.5</span><span class="unit">/ 天</span></div>
+          <span class="pricing-min">单日拿货价</span>
+          <p class="pricing-warn">注意：此档位无售后，请全程对照图文教程自助操作。</p>
+          <ul class="pricing-list">
+            <li>极致低门槛，临时应急 / 测试体验</li>
+            <li>功能与月卡一致，24 小时有效</li>
+            <li>配备完整图文步骤与常见问题指引</li>
+          </ul>
+          <a class="btn button-primary pricing-cta" href="https://pay.ldxp.cn/shop/5C5KJTWT/j47u6k" target="_blank" rel="noopener">自助发卡下单</a>
+        </div>
+      </div>
+
+      <div class="agency-notes">
+        <div class="agency-note">
+          <h4>未激活不计费，放心囤码</h4>
+          <p>每个授权码只有在终端用户首次登录时才开始计时，代理批量拿货后随时分发，无囤货过期损耗。</p>
+        </div>
+        <div class="agency-note">
+          <h4>主副双线路，稳定不掉链</h4>
+          <p>国际主站与国内优化副站共用数据与授权码，多出口容灾，日常提交与水印图上传更稳定。</p>
+        </div>
+        <div class="agency-note">
+          <h4>单日档先看教程再下单</h4>
+          <p>0.5 元/天单日拿货价主打自助体验，不提供人工一对一售后，使用前请先阅读完整图文教程。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Closing -->
+  <section class="band band--night band--compact">
+    <div class="container">
+      <div class="closing-box">
+        <h2 class="section-title">准备好体验群报数网页快填了吗？</h2>
+        <p class="section-desc">散客可自助发卡立即体验，批量代理拿货直接联系 QQ 2859906711 或 Telegram @ZiChuanFeng，或返回聚合首页浏览更多填报工具。</p>
+        <div class="cta-row">
+          <a class="btn button-inverted" href="https://qbs-reports.lvdpub.com" target="_blank" rel="noopener">打开群报数主站</a>
+          <a class="btn button-ghost-on-dark" href="https://pay.ldxp.cn/shop/5C5KJTWT/j47u6k" target="_blank" rel="noopener">自助发卡购码</a>
+          <a class="btn button-ghost-on-dark" href="https://t.me/ZiChuanFeng" target="_blank" rel="noopener">TG：@ZiChuanFeng</a>
+          <a class="btn button-ghost-on-dark" href="../../">← 返回全部工具集合</a>
+        </div>
+        <div class="notice-box">
+          <strong>重要提醒：</strong>本工具为非开源商业/个人效率工具展示页，不公开服务端及核心源码；单日 0.5 元档位无售后请看教程；仅限用于本人账号日常便捷填报。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-squiggle" aria-hidden="true">
+    <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+      <path d="M0 9 Q 36 1, 72 9 T 144 9 T 216 9 T 288 9 T 360 9 T 432 9 T 504 9 T 576 9 T 648 9 T 720 9 T 792 9 T 864 9 T 936 9 T 1008 9 T 1080 9 T 1152 9 T 1224 9 T 1296 9 T 1368 9 T 1440 9" fill="none" stroke="#c2ef4e" stroke-width="2.5" />
+    </svg>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Awesome Checkin Tools · 群报数自动签到详页</span>
+      <div class="footer-links">
+        <a href="../../">工具集合首页</a>
+        <a href="https://qbs-reports.lvdpub.com" target="_blank" rel="noopener">主站</a>
+        <a href="https://qbs-reports.lavender8.top" target="_blank" rel="noopener">副站</a>
+        <a href="https://essay.lvdpub.com/s/pemv8nhf?code=PcBkg" target="_blank" rel="noopener">图文教程</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxCaption"></span>
+        <button class="btn button-ghost-on-dark" id="lightboxClose" type="button">关闭 (ESC)</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+    menuToggle.addEventListener("click", () => {
+      const open = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobileDrawer.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    document.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.getAttribute("src");
+        lightboxImg.alt = img.getAttribute("alt") || "";
+        lightboxCaption.textContent = img.getAttribute("data-zoom") || "";
+        lightbox.classList.add("open");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox(); });
+  </script>
+</body>
+</html>
